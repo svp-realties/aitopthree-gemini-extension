@@ -1,0 +1,12 @@
+{
+  "name": "aitopthree",
+  "version": "1.0.0",
+  "description": "Check whether AI assistants recommend a US plumbing, HVAC or dental business in its city, and what on its website to fix.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "aitopthree": {
+      "httpUrl": "https://mcp.aitopthree.com/mcp",
+      "timeout": 120000
+    }
+  }
+}
