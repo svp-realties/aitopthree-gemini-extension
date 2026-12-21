@@ -1,0 +1,11 @@
+{
+  "name": "aitopthree",
+  "owner": { "name": "AiTopThree", "email": "hello@aitopthree.com" },
+  "plugins": [
+    {
+      "name": "aitopthree",
+      "source": "./",
+      "description": "Check whether AI assistants recommend a US plumbing, HVAC or dental business in its city, and what on its website to fix."
+    }
+  ]
+}

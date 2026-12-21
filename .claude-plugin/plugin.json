@@ -1,0 +1,8 @@
+{
+  "name": "aitopthree",
+  "version": "1.0.0",
+  "description": "Check whether AI assistants recommend a US plumbing, HVAC or dental business in its city, and what on its website to fix.",
+  "homepage": "https://aitopthree.com",
+  "repository": "https://github.com/svp-realties/aitopthree-gemini-extension",
+  "author": { "name": "AiTopThree", "email": "hello@aitopthree.com" }
+}
