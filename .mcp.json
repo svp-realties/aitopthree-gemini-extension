@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aitopthree": {
+      "type": "http",
+      "url": "https://mcp.aitopthree.com/mcp"
+    }
+  }
+}

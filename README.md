@@ -21,6 +21,15 @@ This extension connects Gemini CLI to the AiTopThree MCP server at
   and lists fixes with the evidence behind each.
 - **customer_questions**: the questions customers ask AI for your trade and city.
 
+## Install in Claude Code
+
+```
+/plugin marketplace add svp-realties/aitopthree-gemini-extension
+/plugin install aitopthree@aitopthree
+```
+
+Or add the server directly: `claude mcp add --transport http aitopthree https://mcp.aitopthree.com/mcp`
+
 The server receives only the business name, website, trade, city and state you ask about.
 Privacy policy: https://aitopthree.com/privacy.html
 
